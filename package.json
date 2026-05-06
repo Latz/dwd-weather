@@ -1,0 +1,18 @@
+{
+  "name": "dwd-weather",
+  "version": "1.0.0",
+  "description": "Node.js CLI tools for German weather forecasts using DWD OpenData",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "dwd-forecast": "src/dwd-forecast/cli.js"
+  },
+  "dependencies": {
+    "unzipper": "^0.12",
+    "xml2js": "^0.6",
+    "minimist": "^1.2"
+  }
+}
